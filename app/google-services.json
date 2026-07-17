@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447924523731",
+    "project_id": "evcharge-3752d",
+    "storage_bucket": "evcharge-3752d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447924523731:android:5147c8bf30126f3d503a26",
+        "android_client_info": {
+          "package_name": "com.example.evcharge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHq3wLafKSH-afKACKYtO4j1MkvmuwZQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

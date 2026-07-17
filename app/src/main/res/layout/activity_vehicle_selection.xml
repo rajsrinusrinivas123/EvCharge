@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:material="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:text="Select your vehicle"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Brand Tabs -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabVehicleBrand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        material:tabIndicatorColor="#FF5722"
+        material:tabSelectedTextColor="#FF5722"
+        material:tabTextColor="#666"/>
+
+    <!-- Search Vehicle -->
+    <EditText
+        android:id="@+id/edtSearchVehicle"
+        android:hint="Search vehicle name"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/rounded_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Vehicle Grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewVehicles"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Add Vehicle Button -->
+    <Button
+        android:id="@+id/btnAddVehicle"
+        android:text="Add Vehicle"
+        android:textColor="#FFF"
+        android:backgroundTint="#FF7043"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
